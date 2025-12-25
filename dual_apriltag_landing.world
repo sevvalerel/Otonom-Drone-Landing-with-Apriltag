@@ -1,0 +1,35 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <world name="default">
+    
+    <include>
+      <uri>model://sun</uri>
+    </include>
+    
+    <include>
+      <uri>model://ground_plane</uri>
+    </include>
+    
+    <!-- AprilTag ID=0 -->
+    <include>
+      <uri>model://tag36_11_00000</uri>
+      <name>tag36_11_00000</name>
+      <pose>-3 0 0.001 0 0 0</pose>
+    </include>
+    
+    <!-- AprilTag ID=1 -->
+    <include>
+      <uri>model://tag36_11_00001</uri>
+      <name>tag36_11_00001</name>
+      <pose>0 0 0.001 0 0 0</pose>
+    </include>
+    
+    <!-- AprilTag ID=2 -->
+    <include>
+      <uri>model://tag36_11_00002</uri>
+      <name>tag36_11_00002</name>
+      <pose>3 0 0.001 0 0 0</pose>
+    </include>
+    
+  </world>
+</sdf>
